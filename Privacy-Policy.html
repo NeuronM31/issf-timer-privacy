@@ -165,6 +165,7 @@
     <a href="#hi">हिन्दी</a>
     <a href="#hin">HINGLISH</a>
     <a href="#hr">HRVATSKI</a>
+    <a href="#id">BAHASA INDONESIA</a>
     <a href="#it">ITALIANO</a>
     <a href="#ja">日本語</a>
     <a href="#ko">한국어</a>
@@ -172,7 +173,9 @@
     <a href="#rm">RUMANTSCH</a>
     <a href="#ro">ROMÂNĂ</a>
     <a href="#ru">РУССКИЙ</a>
+    <a href="#th">ไทย</a>
     <a href="#tr">TÜRKÇE</a>
+    <a href="#ur">اردو</a>
     <a href="#vi">TIẾNG VIỆT</a>
     <a href="#zh">中文</a>
   </div>
@@ -1116,6 +1119,77 @@
   <p>Ako se ponašanje aplikacije u budućnosti promijeni, ažurirat ćemo ovu stranicu i promijeniti datum „Valid from” na vrhu. Preporučujemo da povremeno provjerite ovu stranicu.</p>
 </section>
 
+<section class="lang" id="id" lang="id">
+  <h2>Kebijakan Privasi</h2>
+
+  <div class="core">
+    <p><strong>Aplikasi ini tidak mengumpulkan data pribadi apa pun, tidak mengirim apa pun ke server mana pun, dan tidak berisi iklan maupun analitik.</strong> Semua yang dibuat saat menggunakan aplikasi tetap berada di perangkat Anda. Fungsi Multiuser yang bersifat opsional hanya mempertukarkan data teknis — langsung antara dua ponsel, melalui Bluetooth.</p>
+  </div>
+
+  <h3><span class="num">01</span>Pihak yang bertanggung jawab</h3>
+  <p>Aplikasi “Timer for ISSF Training” (pengenal <code>ch.m31.issf.training</code>) diterbitkan oleh Andrzej Węgrzyn. Untuk urusan privasi, silakan menulis ke alamat yang tercantum di bagian atas halaman ini.</p>
+
+    <p class="ios">Aplikasi ini memiliki pengenal yang sama di iPhone (App Store) dan di Android (Google Play).</p>
+
+  <h3><span class="num">02</span>Akses mikrofon</h3>
+  <p>Aplikasi meminta izin <code>RECORD_AUDIO</code> karena mendeteksi tembakan melalui suara. Tanpa izin ini, pengukuran waktu tembakan — fungsi inti aplikasi — tidak dapat berjalan.</p>
+  <p>Cara kerjanya:</p>
+  <ul>
+    <li>audio dianalisis <strong>hanya di perangkat Anda</strong>, secara waktu nyata,</li>
+    <li>aplikasi tidak mengukur apa pun selain <strong>tingkat suara</strong>, untuk mengenali saat terjadinya tembakan,</li>
+    <li>tidak ada rekaman yang <strong>pernah ditulis ke dalam file</strong>,</li>
+    <li>audio <strong>tidak pernah dikirim</strong> atau dibagikan,</li>
+    <li>pendengaran hanya aktif selama jendela penembakan dan berhenti begitu jendela itu berakhir.</li>
+  </ul>
+
+    <p class="ios"><strong>iPhone:</strong> sistem meminta akses mikrofon melalui kotak dialog persetujuannya sendiri. Semua yang dijelaskan di atas berlaku dengan cara yang sama.</p>
+
+  <h3><span class="num">03</span>Bluetooth — Multiuser (start bersama)</h3>
+  <p>Fungsi Multiuser yang bersifat opsional menghubungkan dua ponsel yang menjalankan aplikasi ini secara langsung melalui Bluetooth Low Energy, sehingga keduanya memulai latihan yang sama pada saat yang sama. Fungsi ini hanya bekerja selama Anda menggunakannya: ponsel hanya terlihat oleh perangkat lain selama layar Client-nya terbuka, dan tidak ada sambungan yang dibuat tanpa persetujuan Anda.</p>
+  <p>Izin: pada Android 12 dan yang lebih baru, aplikasi meminta <code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code> dan <code>BLUETOOTH_ADVERTISE</code> (“Perangkat di sekitar”). Pemindaian dinyatakan tidak digunakan untuk menentukan lokasi. Pada Android 11 dan yang lebih lama, sistem hanya mengizinkan pemindaian Bluetooth dengan izin lokasi (<code>ACCESS_FINE_LOCATION</code>) — aplikasi meminta izin tersebut semata-mata untuk alasan ini dan <strong>tidak pernah membaca atau menyimpan lokasi Anda</strong>.</p>
+  <p>Hal-hal yang dipertukarkan kedua ponsel — secara langsung dan hanya di antara keduanya:</p>
+  <ul>
+    <li>Timer ID — pengenal yang dihasilkan di ponsel (kode bahasa dan angka yang diturunkan dari saat pengenal itu dibuat), yang tidak berisi data pribadi,</li>
+    <li>versi aplikasi, platform, serta produsen dan model ponsel,</li>
+    <li>latihan atau acara yang dipilih beserta pengaturannya, perintah mulai dan berhenti, serta sinyal sinkronisasi jam.</li>
+  </ul>
+  <p>Setiap ponsel mengingat ID Timer yang pernah terhubung dengannya (beserta waktunya), sehingga sambungan berikutnya tidak memerlukan persetujuan. Daftar ini hanya disimpan di perangkat. Tidak ada yang dikirim ke server mana pun. Selama sesi bersama, deteksi tembakan dimatikan di kedua ponsel.</p>
+
+    <p class="ios"><strong>iPhone:</strong> Multiuser belum tersedia di iPhone — aplikasi iOS tidak menggunakan Bluetooth.</p>
+
+  <h3><span class="num">04</span>Hasil latihan</h3>
+  <p>Waktu tembakan, waktu antartembakan (split), skor, kelas senjata api dan komentar yang Anda masukkan, riwayat sesi, serta data klub yang Anda berikan (nama, situs web, logo) disimpan <strong>di perangkat Anda</strong>. Kami tidak memiliki akses ke data tersebut.</p>
+  <p>Jika Anda mengaktifkan Android Backup (Auto Backup), Android dapat menyalin data ini ke akun Google Anda. Hal itu terjadi dalam layanan Google, berdasarkan kebijakan privasi Google, dan tetap berada dalam kendali Anda — Anda dapat menonaktifkannya di pengaturan perangkat. Data lisensi sengaja dikecualikan dari pencadangan tersebut.</p>
+  <p>Menghapus instalasi aplikasi akan menghapus semua hasil yang tersimpan. Anda juga dapat menghapus riwayat dengan menghapus data aplikasi di pengaturan sistem.</p>
+
+    <p class="ios"><strong>iPhone:</strong> data aplikasi dapat disertakan dalam cadangan iCloud atau cadangan komputer Anda jika fitur tersebut diaktifkan — dalam layanan Apple, berdasarkan kebijakan privasi Apple; Anda dapat menonaktifkannya di pengaturan iPhone. Anda memilih logo klub melalui pemilih foto sistem: aplikasi hanya menerima foto yang dipilih dan tidak memiliki akses ke pustaka foto Anda.</p>
+
+  <h3><span class="num">05</span>Pembelian dalam aplikasi</h3>
+  <p>Fitur berbayar dijual melalui sistem penagihan Google Play. Google menangani seluruh proses pembelian — aplikasi <strong>tidak pernah melihat atau menyimpan</strong> data kartu, alamat penagihan, atau informasi pembayaran lainnya. Aplikasi hanya menerima konfirmasi bahwa suatu pembelian aktif, yang disimpan secara lokal dalam bentuk terenkripsi.</p>
+  <p>Aplikasi menggunakan koneksi internet untuk memproses pembelian dan memeriksa pembaruan. Aplikasi hanya terhubung ke layanan Google Play dan tidak ke yang lain.</p>
+
+    <p class="ios"><strong>iPhone:</strong> fitur berbayar dijual melalui App Store. Apple menangani seluruh proses pembelian — aplikasi tidak pernah melihat data kartu atau informasi pembayaran lainnya. Aplikasi hanya menerima konfirmasi pembelian aktif dari App Store, yang disimpan secara lokal di perangkat. Di iPhone, aplikasi hanya terhubung ke layanan App Store, untuk memproses pembelian.</p>
+
+  <h3><span class="num">06</span>Yang tidak dilakukan aplikasi</h3>
+  <ul>
+    <li>tidak ada akun pengguna, tidak ada proses masuk (sign-in),</li>
+    <li>tidak mengumpulkan nama, alamat email, nomor telepon, atau pengenal iklan,</li>
+    <li>tidak menentukan atau menyimpan lokasi Anda (untuk pemindaian Bluetooth pada Android 11 dan yang lebih lama, lihat bagian 03),</li>
+    <li>tidak menggunakan layanan analitik, statistik penggunaan, atau pelaporan kerusakan,</li>
+    <li>tidak menampilkan iklan,</li>
+    <li>tidak membagikan data kepada pihak ketiga, karena tidak mengumpulkan data apa pun.</li>
+  </ul>
+
+  <h3><span class="num">07</span>Anak-anak</h3>
+  <p>Aplikasi ini adalah alat latihan bagi peserta olahraga menembak dan tidak ditujukan untuk anak-anak. Kami tidak dengan sengaja mengumpulkan data dari anak-anak — kami tidak mengumpulkan data dari siapa pun.</p>
+
+  <h3><span class="num">08</span>Hak Anda</h3>
+  <p>Karena kami tidak mengumpulkan maupun memproses data pribadi Anda, kami tidak memiliki informasi yang dapat kami ungkapkan, perbaiki, atau hapus atas permintaan Anda. Data yang disimpan oleh aplikasi Anda kendalikan sendiri melalui pengaturan perangkat. Jika Anda memiliki pertanyaan tentang privasi, silakan menulis ke alamat kontak.</p>
+
+  <h3><span class="num">09</span>Perubahan kebijakan ini</h3>
+  <p>Jika perilaku aplikasi berubah di masa mendatang, kami akan memperbarui halaman ini dan mengubah tanggal “Berlaku sejak” di bagian atas. Kami menyarankan Anda memeriksa halaman ini sesekali.</p>
+</section>
+
 <!-- ══════════════════ ITALIANO ══════════════════ -->
 <section class="lang" id="it" lang="it">
   <h2>Informativa sulla privacy</h2>
@@ -1620,6 +1694,77 @@
   <p>Если поведение приложения в будущем изменится, мы обновим эту страницу и дату «Valid from» вверху. Рекомендуем время от времени проверять эту страницу.</p>
 </section>
 
+<section class="lang" id="th" lang="th">
+  <h2>นโยบายความเป็นส่วนตัว</h2>
+
+  <div class="core">
+    <p><strong>แอปนี้ไม่เก็บข้อมูลส่วนบุคคล ไม่ส่งสิ่งใดไปยังเซิร์ฟเวอร์ใด ๆ และไม่มีโฆษณาหรือระบบวิเคราะห์การใช้งาน</strong> ทุกสิ่งที่เกิดขึ้นขณะใช้แอปจะอยู่ในอุปกรณ์ของคุณเท่านั้น ฟังก์ชัน Multiuser ซึ่งเป็นตัวเลือกเสริมจะแลกเปลี่ยนเฉพาะข้อมูลทางเทคนิค โดยส่งตรงระหว่างโทรศัพท์สองเครื่องผ่าน Bluetooth</p>
+  </div>
+
+  <h3><span class="num">01</span>ผู้รับผิดชอบ</h3>
+  <p>แอป “Timer for ISSF Training” (ตัวระบุ <code>ch.m31.issf.training</code>) เผยแพร่โดย Andrzej Węgrzyn หากมีเรื่องเกี่ยวกับความเป็นส่วนตัว โปรดเขียนมาที่ที่อยู่ซึ่งระบุไว้ด้านบนของหน้านี้</p>
+
+    <p class="ios">แอปมีตัวระบุเดียวกันบน iPhone (App Store) และบน Android (Google Play)</p>
+
+  <h3><span class="num">02</span>การเข้าถึงไมโครโฟน</h3>
+  <p>แอปขอสิทธิ์ <code>RECORD_AUDIO</code> เพราะตรวจจับการยิงจากเสียง หากไม่มีสิทธิ์นี้ การจับเวลาการยิงซึ่งเป็นฟังก์ชันหลักของแอปจะใช้งานไม่ได้</p>
+  <p>วิธีการทำงาน:</p>
+  <ul>
+    <li>เสียงถูกวิเคราะห์ <strong>บนอุปกรณ์ของคุณเท่านั้น</strong> แบบเรียลไทม์</li>
+    <li>แอปวัดเพียง <strong>ระดับเสียง</strong> เพื่อรับรู้จังหวะที่เกิดการยิง</li>
+    <li><strong>ไม่มีการบันทึก</strong>เสียงลงในไฟล์ไม่ว่ากรณีใด</li>
+    <li>เสียง<strong>ไม่ถูกส่งต่อ</strong>หรือแบ่งปันให้ผู้ใด</li>
+    <li>การฟังเสียงทำงานเฉพาะในช่วงเวลายิงและหยุดทันทีที่สิ้นสุดช่วงนั้น</li>
+  </ul>
+
+    <p class="ios"><strong>iPhone:</strong> ระบบจะขอสิทธิ์เข้าถึงไมโครโฟนผ่านกล่องโต้ตอบขอความยินยอมของระบบเอง ข้อความทั้งหมดข้างต้นใช้บังคับเช่นเดียวกัน</p>
+
+  <h3><span class="num">03</span>Bluetooth — Multiuser (การเริ่มพร้อมกัน)</h3>
+  <p>ฟังก์ชัน Multiuser ซึ่งเป็นตัวเลือกเสริมเชื่อมต่อโทรศัพท์สองเครื่องที่ใช้แอปเข้าด้วยกันโดยตรงผ่าน Bluetooth Low Energy เพื่อให้ทั้งสองเครื่องเริ่มการฝึกเดียวกันในขณะเดียวกัน ฟังก์ชันนี้ทำงานเฉพาะเมื่อคุณใช้งานเท่านั้น โทรศัพท์จะปรากฏให้เครื่องอื่นเห็นเฉพาะขณะที่หน้าจอ Client เปิดอยู่ และจะไม่มีการเชื่อมต่อใด ๆ หากคุณไม่ยินยอม</p>
+  <p>สิทธิ์ที่ใช้: บน Android 12 ขึ้นไป แอปขอสิทธิ์ <code>BLUETOOTH_SCAN</code>, <code>BLUETOOTH_CONNECT</code> และ <code>BLUETOOTH_ADVERTISE</code> (“อุปกรณ์ที่อยู่ใกล้เคียง”) โดยประกาศว่าการสแกนไม่ได้ใช้เพื่อหาตำแหน่งที่ตั้ง บน Android 11 และเวอร์ชันเก่ากว่า ระบบอนุญาตให้สแกน Bluetooth ได้เฉพาะเมื่อมีสิทธิ์เข้าถึงตำแหน่งที่ตั้ง (<code>ACCESS_FINE_LOCATION</code>) แอปขอสิทธิ์นี้ด้วยเหตุผลดังกล่าวเท่านั้น และ<strong>ไม่เคยอ่านหรือจัดเก็บตำแหน่งที่ตั้งของคุณ</strong></p>
+  <p>ข้อมูลที่โทรศัพท์ทั้งสองเครื่องแลกเปลี่ยนกัน โดยส่งตรงและส่งถึงกันเท่านั้น:</p>
+  <ul>
+    <li>Timer ID ซึ่งเป็นตัวระบุที่สร้างขึ้นบนโทรศัพท์ (รหัสภาษาและตัวเลขที่ได้จากช่วงเวลาที่สร้าง) และไม่มีข้อมูลส่วนบุคคล</li>
+    <li>เวอร์ชันของแอป แพลตฟอร์ม และผู้ผลิตและรุ่นของโทรศัพท์</li>
+    <li>การฝึกหรือรายการแข่งขันที่เลือกพร้อมการตั้งค่า คำสั่งเริ่มและหยุด และสัญญาณซิงโครไนซ์นาฬิกา</li>
+  </ul>
+  <p>โทรศัพท์แต่ละเครื่องจดจำ ID ของ Timer ที่เคยเชื่อมต่อ (และเวลาที่เชื่อมต่อ) เพื่อไม่ต้องขออนุมัติใหม่ในการเชื่อมต่อครั้งถัดไป รายการนี้จัดเก็บบนอุปกรณ์เท่านั้น ไม่มีสิ่งใดถูกส่งไปยังเซิร์ฟเวอร์ใด ๆ ระหว่างการใช้งานร่วมกัน การตรวจจับการยิงจะถูกปิดบนโทรศัพท์ทั้งสองเครื่อง</p>
+
+    <p class="ios"><strong>iPhone:</strong> ขณะนี้ Multiuser ยังไม่พร้อมใช้งานบน iPhone — แอป iOS ไม่ใช้ Bluetooth</p>
+
+  <h3><span class="num">04</span>ผลการฝึก</h3>
+  <p>เวลายิง เวลาคั่นระหว่างนัด คะแนน ประเภทอาวุธปืน และความเห็นที่คุณป้อน ประวัติการฝึก และรายละเอียดสโมสรที่คุณระบุ (ชื่อ เว็บไซต์ โลโก้) จัดเก็บ<strong>บนอุปกรณ์ของคุณ</strong> เราไม่มีสิทธิ์เข้าถึงข้อมูลเหล่านี้</p>
+  <p>หากคุณเปิดใช้การสำรองข้อมูลของ Android (Auto Backup) Android อาจคัดลอกข้อมูลนี้ไปยังบัญชี Google ของคุณ ซึ่งเกิดขึ้นภายในบริการของ Google ภายใต้นโยบายความเป็นส่วนตัวของ Google และอยู่ในการควบคุมของคุณ คุณสามารถปิดได้ในการตั้งค่าอุปกรณ์ ข้อมูลใบอนุญาตถูกยกเว้นจากการสำรองข้อมูลนี้โดยเจตนา</p>
+  <p>การถอนการติดตั้งแอปจะลบผลลัพธ์ทั้งหมดที่จัดเก็บไว้ คุณยังล้างประวัติได้โดยล้างข้อมูลของแอปในการตั้งค่าระบบ</p>
+
+    <p class="ios"><strong>iPhone:</strong> ข้อมูลของแอปอาจรวมอยู่ในการสำรองข้อมูลผ่าน iCloud หรือคอมพิวเตอร์ของคุณหากคุณเปิดใช้ไว้ ซึ่งอยู่ภายในบริการของ Apple ภายใต้นโยบายความเป็นส่วนตัวของ Apple และคุณสามารถปิดได้ในการตั้งค่า iPhone คุณเลือกโลโก้สโมสรผ่านตัวเลือกรูปภาพของระบบ แอปจะได้รับเฉพาะรูปภาพที่เลือก และไม่มีสิทธิ์เข้าถึงคลังรูปภาพของคุณ</p>
+
+  <h3><span class="num">05</span>การซื้อในแอป</h3>
+  <p>ฟีเจอร์แบบชำระเงินจำหน่ายผ่านระบบเรียกเก็บเงินของ Google Play โดย Google ดำเนินการขั้นตอนการซื้อทั้งหมด แอป<strong>ไม่เคยเห็นหรือจัดเก็บ</strong>รายละเอียดบัตร ที่อยู่สำหรับออกใบเรียกเก็บเงิน หรือข้อมูลการชำระเงินอื่นใด แอปได้รับเพียงการยืนยันว่าการซื้อยังมีผลอยู่ ซึ่งจัดเก็บในเครื่องในรูปแบบเข้ารหัส</p>
+  <p>แอปใช้การเชื่อมต่ออินเทอร์เน็ตเพื่อดำเนินการซื้อและตรวจสอบการอัปเดต โดยเชื่อมต่อกับบริการของ Google Play เท่านั้น และไม่เชื่อมต่อกับที่อื่น</p>
+
+    <p class="ios"><strong>iPhone:</strong> ฟีเจอร์แบบชำระเงินจำหน่ายผ่าน App Store โดย Apple ดำเนินการขั้นตอนการซื้อทั้งหมด แอปไม่เคยเห็นรายละเอียดบัตรหรือข้อมูลการชำระเงินอื่นใด แอปได้รับเพียงการยืนยันการซื้อที่ยังมีผลจาก App Store ซึ่งจัดเก็บในเครื่อง บน iPhone แอปเชื่อมต่อกับบริการของ App Store เท่านั้น เพื่อดำเนินการซื้อ</p>
+
+  <h3><span class="num">06</span>สิ่งที่แอปไม่ทำ</h3>
+  <ul>
+    <li>ไม่มีบัญชีผู้ใช้ ไม่ต้องลงชื่อเข้าใช้</li>
+    <li>ไม่เก็บชื่อ ที่อยู่อีเมล หมายเลขโทรศัพท์ หรือรหัสระบุตัวตนสำหรับโฆษณา</li>
+    <li>ไม่ระบุหรือจัดเก็บตำแหน่งที่ตั้งของคุณ (สำหรับการสแกน Bluetooth บน Android 11 และเวอร์ชันเก่ากว่า โปรดดูหัวข้อ 03)</li>
+    <li>ไม่ใช้บริการวิเคราะห์ สถิติการใช้งาน หรือการรายงานข้อขัดข้อง</li>
+    <li>ไม่แสดงโฆษณา</li>
+    <li>ไม่แบ่งปันข้อมูลกับบุคคลที่สาม เพราะไม่ได้รวบรวมข้อมูลใด ๆ</li>
+  </ul>
+
+  <h3><span class="num">07</span>เด็ก</h3>
+  <p>แอปนี้เป็นเครื่องมือฝึกสำหรับนักกีฬายิงปืนที่เข้าแข่งขัน และไม่ได้มุ่งเป้าหมายไปที่เด็ก เราไม่เก็บข้อมูลจากเด็กโดยรู้เห็น และที่จริงเราไม่เก็บข้อมูลจากผู้ใดเลย</p>
+
+  <h3><span class="num">08</span>สิทธิ์ของคุณ</h3>
+  <p>เนื่องจากเราไม่เก็บและไม่ประมวลผลข้อมูลส่วนบุคคลของคุณ เราจึงไม่มีข้อมูลใดที่จะเปิดเผย แก้ไข หรือลบตามคำขอได้ คุณควบคุมข้อมูลที่แอปจัดเก็บได้ด้วยตนเองผ่านการตั้งค่าอุปกรณ์ หากมีคำถามเกี่ยวกับความเป็นส่วนตัว โปรดเขียนมาที่ที่อยู่สำหรับติดต่อ</p>
+
+  <h3><span class="num">09</span>การเปลี่ยนแปลงนโยบายนี้</h3>
+  <p>หากพฤติกรรมของแอปเปลี่ยนแปลงในอนาคต เราจะปรับปรุงหน้านี้และเปลี่ยนวันที่ “มีผลตั้งแต่” ที่ด้านบน เราแนะนำให้ตรวจดูหน้านี้เป็นครั้งคราว</p>
+</section>
+
 <!-- ══════════════════ TÜRKÇE ══════════════════ -->
 <section class="lang" id="tr" lang="tr">
   <h2>Gizlilik Politikası</h2>
@@ -1690,6 +1835,77 @@
 
   <h3><span class="num">09</span>Bu politikadaki değişiklikler</h3>
   <p>Uygulamanın davranışı gelecekte değişirse bu sayfayı günceller ve üstteki "Valid from" tarihini değiştiririz. Bu sayfayı ara sıra kontrol etmenizi öneririz.</p>
+</section>
+
+<section class="lang" id="ur" lang="ur" dir="rtl">
+  <h2>رازداری کی پالیسی</h2>
+
+  <div class="core">
+    <p><strong>یہ ایپ کوئی ذاتی ڈیٹا جمع نہیں کرتی، کسی سرور کو کچھ نہیں بھیجتی، اور اس میں کوئی اشتہار یا تجزیاتی (اینالیٹکس) نظام نہیں ہے۔</strong> ایپ کے استعمال کے دوران جو کچھ بھی بنتا ہے وہ آپ کے آلے پر ہی رہتا ہے۔ اختیاری Multiuser فیچر صرف تکنیکی ڈیٹا کا تبادلہ کرتا ہے — دو فونز کے درمیان براہِ راست، بلوٹوتھ کے ذریعے۔</p>
+  </div>
+
+  <h3><span class="num">01</span>ذمہ دار کون ہے</h3>
+  <p>ایپ “Timer for ISSF Training” (شناخت کنندہ <code>ch.m31.issf.training</code>) Andrzej Węgrzyn کی جانب سے شائع کی گئی ہے۔ رازداری سے متعلق امور کے لیے اس صفحے کے اوپر دیے گئے پتے پر لکھیں۔</p>
+
+    <p class="ios">یہ ایپ iPhone (App Store) پر بھی وہی شناخت کنندہ رکھتی ہے جو Android (Google Play) پر ہے۔</p>
+
+  <h3><span class="num">02</span>مائیکروفون تک رسائی</h3>
+  <p>ایپ <code>RECORD_AUDIO</code> کی اجازت طلب کرتی ہے کیونکہ وہ آواز کے ذریعے فائر کا پتا لگاتی ہے۔ اس کے بغیر فائر کی ٹائمنگ — جو ایپ کا بنیادی کام ہے — کام نہیں کرتی۔</p>
+  <p>یہ کیسے کام کرتا ہے:</p>
+  <ul>
+    <li>آواز کا تجزیہ <strong>صرف آپ کے آلے پر</strong>، حقیقی وقت میں کیا جاتا ہے،</li>
+    <li>ایپ فائر کے لمحے کو پہچاننے کے لیے صرف <strong>آواز کی سطح</strong> ناپتی ہے، اور کچھ نہیں،</li>
+    <li>کوئی ریکارڈنگ <strong>کبھی فائل میں نہیں لکھی جاتی</strong>،</li>
+    <li>آواز <strong>کبھی منتقل نہیں کی جاتی</strong> اور نہ کسی کے ساتھ شیئر کی جاتی ہے،</li>
+    <li>سننے کا عمل صرف شوٹنگ کی مدت کے دوران فعال رہتا ہے اور اس کے ختم ہوتے ہی رک جاتا ہے۔</li>
+  </ul>
+
+    <p class="ios"><strong>iPhone:</strong> سسٹم مائیکروفون تک رسائی اپنے رضامندی کے ڈائیلاگ میں مانگتا ہے۔ اوپر بیان کی گئی ہر بات اسی طرح لاگو ہوتی ہے۔</p>
+
+  <h3><span class="num">03</span>بلوٹوتھ — Multiuser (مشترکہ آغاز)</h3>
+  <p>اختیاری Multiuser فیچر ایپ چلانے والے دو فونز کو براہِ راست Bluetooth Low Energy کے ذریعے جوڑتا ہے تاکہ دونوں ایک ہی تربیتی سیشن ایک ہی لمحے پر شروع کریں۔ یہ صرف اسی وقت کام کرتا ہے جب آپ اسے استعمال کریں: فون دوسروں کو صرف اسی وقت دکھائی دیتا ہے جب اس کی Client اسکرین کھلی ہو، اور آپ کی رضامندی کے بغیر کوئی کنکشن قائم نہیں ہوتا۔</p>
+  <p>اجازتیں: Android 12 اور اس کے بعد کے ورژنز پر ایپ <code>BLUETOOTH_SCAN</code>، <code>BLUETOOTH_CONNECT</code> اور <code>BLUETOOTH_ADVERTISE</code> (“قریبی آلات”) کی اجازتیں مانگتی ہے۔ اسکیننگ کو اس طرح ظاہر کیا گیا ہے کہ اسے مقام معلوم کرنے کے لیے استعمال نہیں کیا جاتا۔ Android 11 اور اس سے پرانے ورژنز پر سسٹم بلوٹوتھ اسکیننگ کی اجازت صرف مقام کی اجازت (<code>ACCESS_FINE_LOCATION</code>) کے ساتھ دیتا ہے — ایپ اسے صرف اسی وجہ سے مانگتی ہے اور آپ کا مقام <strong>کبھی نہیں پڑھتی اور نہ محفوظ کرتی ہے</strong>۔</p>
+  <p>دونوں فونز آپس میں کیا تبادلہ کرتے ہیں — براہِ راست اور صرف ایک دوسرے کے ساتھ:</p>
+  <ul>
+    <li>Timer ID — فون پر بنایا گیا ایک شناخت کنندہ (زبان کا کوڈ اور اس کے بننے کے لمحے سے اخذ کردہ ہندسے)، جس میں کوئی ذاتی ڈیٹا نہیں ہوتا،</li>
+    <li>ایپ کا ورژن، پلیٹ فارم، اور فون کا مینوفیکچرر اور ماڈل،</li>
+    <li>منتخب کردہ تربیت یا ایونٹ اور اس کی سیٹنگز، اسٹارٹ اور اسٹاپ کی ہدایات، اور گھڑیوں کی ہم وقت سازی (سنکرونائزیشن) کے سگنل۔</li>
+  </ul>
+  <p>ہر فون ان Timers کے IDs (اور کنکشن کے وقت) کو یاد رکھتا ہے جن سے وہ جڑ چکا ہے، تاکہ اگلے کنکشن کے لیے منظوری کی ضرورت نہ پڑے۔ یہ فہرست صرف آلے پر محفوظ رہتی ہے۔ کوئی چیز کسی سرور کو نہیں بھیجی جاتی۔ مشترکہ سیشن کے دوران دونوں فونز پر فائر کی شناخت بند کر دی جاتی ہے۔</p>
+
+    <p class="ios"><strong>iPhone:</strong> Multiuser فی الحال iPhone پر دستیاب نہیں ہے — iOS ایپ بلوٹوتھ استعمال نہیں کرتی۔</p>
+
+  <h3><span class="num">04</span>تربیت کے نتائج</h3>
+  <p>فائر کے اوقات، اسپلٹس، آپ کے درج کردہ اسکور، آتشیں ہتھیار کی کلاس اور تبصرے، سیشن کی تاریخ اور آپ کی فراہم کردہ کلب کی تفصیلات (نام، ویب سائٹ، لوگو) <strong>آپ کے آلے پر</strong> محفوظ ہوتی ہیں۔ ہمیں ان تک کوئی رسائی حاصل نہیں۔</p>
+  <p>اگر آپ نے Android Backup (Auto Backup) فعال کر رکھا ہو تو Android یہ ڈیٹا آپ کے Google اکاؤنٹ میں کاپی کر سکتا ہے۔ یہ Google کی سروسز کے اندر، Google کی رازداری کی پالیسی کے تحت ہوتا ہے، اور آپ کے اختیار میں رہتا ہے — آپ اسے اپنے آلے کی سیٹنگز میں بند کر سکتے ہیں۔ لائسنس کا ڈیٹا جان بوجھ کر اس بیک اپ سے خارج رکھا گیا ہے۔</p>
+  <p>ایپ ان انسٹال کرنے سے تمام محفوظ شدہ نتائج حذف ہو جاتے ہیں۔ آپ سسٹم سیٹنگز میں ایپ کا ڈیٹا صاف کر کے بھی تاریخ مٹا سکتے ہیں۔</p>
+
+    <p class="ios"><strong>iPhone:</strong> اگر آپ نے iCloud یا کمپیوٹر کا بیک اپ آن کر رکھا ہو تو ایپ کا ڈیٹا اس میں شامل ہو سکتا ہے — یہ Apple کی سروسز کے اندر، Apple کی رازداری کی پالیسی کے تحت ہوتا ہے؛ آپ اسے iPhone کی سیٹنگز میں بند کر سکتے ہیں۔ کلب کا لوگو آپ سسٹم کے فوٹو پکر میں منتخب کرتے ہیں: ایپ کو صرف منتخب کی گئی تصویر ملتی ہے اور آپ کی فوٹو لائبریری تک اس کی کوئی رسائی نہیں ہوتی۔</p>
+
+  <h3><span class="num">05</span>ایپ کے اندر خریداریاں</h3>
+  <p>ادائیگی والے فیچرز Google Play کے بلنگ سسٹم کے ذریعے فروخت کیے جاتے ہیں۔ خریداری کا پورا عمل Google سنبھالتا ہے — ایپ کارڈ کی تفصیلات، بلنگ کے پتے یا ادائیگی کی کوئی دوسری معلومات <strong>کبھی نہیں دیکھتی اور نہ محفوظ کرتی ہے</strong>۔ اسے صرف اس بات کی تصدیق ملتی ہے کہ خریداری فعال ہے، جو مقامی طور پر انکرپٹ شدہ شکل میں محفوظ کی جاتی ہے۔</p>
+  <p>ایپ خریداریاں سنبھالنے اور اپ ڈیٹس چیک کرنے کے لیے انٹرنیٹ کنکشن استعمال کرتی ہے۔ یہ صرف Google Play کی سروسز سے جڑتی ہے، کسی اور سے نہیں۔</p>
+
+    <p class="ios"><strong>iPhone:</strong> ادائیگی والے فیچرز App Store کے ذریعے فروخت کیے جاتے ہیں۔ خریداری کا پورا عمل Apple سنبھالتا ہے — ایپ کارڈ کی تفصیلات یا ادائیگی کی کوئی دوسری معلومات کبھی نہیں دیکھتی۔ اسے App Store سے صرف فعال خریداری کی تصدیق ملتی ہے، جو آلے پر مقامی طور پر محفوظ کی جاتی ہے۔ iPhone پر ایپ خریداریاں سنبھالنے کے لیے صرف App Store کی سروسز سے جڑتی ہے۔</p>
+
+  <h3><span class="num">06</span>ایپ کیا نہیں کرتی</h3>
+  <ul>
+    <li>کوئی صارف اکاؤنٹ نہیں، کوئی سائن اِن نہیں،</li>
+    <li>نام، ای میل پتا، فون نمبر یا اشتہاری شناخت کنندہ جمع نہیں کرتی،</li>
+    <li>آپ کا مقام معلوم یا محفوظ نہیں کرتی (Android 11 اور پرانے ورژنز پر بلوٹوتھ اسکیننگ کے لیے سیکشن 03 دیکھیں)،</li>
+    <li>کوئی اینالیٹکس، استعمال کے اعداد و شمار یا کریش رپورٹنگ سروس استعمال نہیں کرتی،</li>
+    <li>کوئی اشتہار نہیں دکھاتی،</li>
+    <li>تیسرے فریقوں کے ساتھ کوئی ڈیٹا شیئر نہیں کرتی، کیونکہ وہ کچھ جمع ہی نہیں کرتی۔</li>
+  </ul>
+
+  <h3><span class="num">07</span>بچے</h3>
+  <p>یہ ایپ اسپورٹس شوٹنگ کے مقابلہ کاروں کے لیے ایک تربیتی ذریعہ ہے اور بچوں کے لیے نہیں بنائی گئی۔ ہم جان بوجھ کر بچوں سے ڈیٹا جمع نہیں کرتے — ہم کسی سے بھی کوئی ڈیٹا جمع نہیں کرتے۔</p>
+
+  <h3><span class="num">08</span>آپ کے حقوق</h3>
+  <p>چونکہ ہم آپ کا ذاتی ڈیٹا نہ جمع کرتے ہیں اور نہ اس پر کارروائی کرتے ہیں، اس لیے ہمارے پاس ایسی کوئی معلومات نہیں جو درخواست پر ظاہر کی جا سکے، درست کی جا سکے یا حذف کی جا سکے۔ ایپ میں محفوظ ڈیٹا کو آپ خود اپنے آلے کی سیٹنگز کے ذریعے کنٹرول کرتے ہیں۔ رازداری سے متعلق کوئی بھی سوال ہو تو رابطے کے پتے پر لکھیں۔</p>
+
+  <h3><span class="num">09</span>اس پالیسی میں تبدیلیاں</h3>
+  <p>اگر مستقبل میں ایپ کے طرزِ عمل میں تبدیلی آئی تو ہم اس صفحے کو اپ ڈیٹ کریں گے اور اوپر دی گئی “نافذالعمل از” کی تاریخ بدل دیں گے۔ ہم مشورہ دیتے ہیں کہ آپ وقتاً فوقتاً یہ صفحہ دیکھتے رہیں۔</p>
 </section>
 
 <!-- ══════════════════ TIẾNG VIỆT ══════════════════ -->
