@@ -11,6 +11,6 @@ Published by Andrzej Węgrzyn. Hosted via GitHub Pages and linked from the Googl
 
 Valid from 2026-12-02.
 
-Both documents are available in 23 languages: English, Czech, Hungarian, Polish, Slovak, Arabic, Chinese (Simplified), Filipino, French, German, Hindi, Hinglish, Croatian, Italian, Japanese, Korean, Portuguese (Brazil), Romansh, Romanian, Russian, Spanish, Turkish and Vietnamese.
+Privacy policy and EULA in 26 languages: English, Czech, Hungarian, Polish, Slovak, Arabic, Chinese (Simplified), Filipino, French, German, Hindi, Hinglish, Croatian, Indonesian, Italian, Japanese, Korean, Portuguese (Brazil), Romansh, Romanian, Russian, Spanish, Thai, Turkish, Urdu and Vietnamese.
 
 Contact: neuron.m31@gmail.com
